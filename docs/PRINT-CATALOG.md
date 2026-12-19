@@ -1,6 +1,6 @@
 # Catalogue des produits d’impression
 
-Accès : **Produits d’impression** dans l’en-tête (`/?view=products`). Le catalogue est personnel, enregistré dans le compte et retrouvé sur les autres appareils. Sans connexion, la gamme de départ peut être consultée et modifiée temporairement ; l’enregistrement exige un compte. Les produits pilotes ne sont pas une copie du catalogue ni des prescriptions de Realisaprint.
+Le catalogue **Produits d’impression** est accessible dans l’en-tête (`/?view=products`). Il est personnel, enregistré dans le compte et retrouvé sur les autres appareils. Sans connexion, la gamme de départ peut être consultée et modifiée temporairement. L’enregistrement exige un compte. Les produits pilotes sont des exemples à adapter aux spécifications de votre imprimeur.
 
 ## Bibliothèques et produits
 

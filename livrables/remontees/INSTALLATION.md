@@ -1,13 +1,13 @@
 # Feuille de style — Gestion des remontées
 
-Le fichier `realisaprint-remontees.css` cible les classes et identifiants de la page fournie : navigation, filtres, export, traitements, quatre blocs et tableaux. Il conserve les couleurs de statut et les éléments masqués utilisés par l’application.
+Le fichier `remontees.css` cible les classes et identifiants de la navigation, des filtres, de l’export, des traitements, des quatre blocs et des tableaux de la page fournie. Il conserve les couleurs de statut et les éléments masqués utilisés par l’application.
 
 ## Installer sur la page réelle
 
 Copier le CSS à côté du HTML ou dans le dossier des styles, puis ajouter cette ligne **en dernier dans `<head>`**, après les feuilles de style existantes :
 
 ```html
-<link rel="stylesheet" href="realisaprint-remontees.css">
+<link rel="stylesheet" href="remontees.css">
 ```
 
 Adapter le chemin si le CSS se trouve dans un autre dossier. Aucun changement des classes ni des identifiants de la page n’est nécessaire. Les variables `--rp-*` en début de fichier permettent de modifier les couleurs et les arrondis.

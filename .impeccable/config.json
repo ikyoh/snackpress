@@ -25,10 +25,10 @@
         "rule": "overused-font",
         "value": "open sans",
         "files": [
-          "livrables/realisaprint/realisaprint-remontees.css"
+          "livrables/remontees/remontees.css"
         ],
         "createdAt": "2026-10-20T18:21:27.093Z",
-        "reason": "Agent: Open Sans est explicitement chargée dans le HTML Realisaprint fourni ; cette feuille de style conserve la typographie existante de cet extranet."
+        "reason": "Le HTML fourni charge explicitement Open Sans. Cette feuille de style conserve la typographie existante de l’extranet."
       },
       {
         "rule": "side-tab",
